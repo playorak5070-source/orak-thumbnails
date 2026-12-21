@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-21",
+  "episode": "2026-12-22",
+  "file": "source.png",
+  "width": 916,
+  "height": 1717,
+  "status": "generated_source_not_final",
+  "approved_video_title": "10년 동안 인사만 하던 이웃이었어요",
+  "approved_cover_lines": [
+    "팥죽 한 그릇",
+    "옆집에 건넸더니",
+    "돌아온 것은?"
+  ],
+  "typography": "image-generated reference style; not a verified font-file composite",
+  "final_export_required": [
+    1080,
+    1920
+  ],
+  "safe_area_validation": "pending",
+  "reason_pending": "PC execution environment became unavailable before export",
+  "prior_completed_version_library_id": "libfile_e6aee00c7ee48191adcda7fcafff8242"
+}
